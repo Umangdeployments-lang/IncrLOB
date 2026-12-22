@@ -1,0 +1,11 @@
+[package]
+name = "incrlob-benches"
+version = "0.1.0"
+edition = "2021"
+description = "Criterion benchmarks for IncrLOB"
+
+[dependencies]
+incrlob-core = { path = "../crates/incrlob-core" }
+criterion = { workspace = true }
+rand = "0.8"
+serde = { workspace = true }

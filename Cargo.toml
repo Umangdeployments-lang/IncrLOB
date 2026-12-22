@@ -1,0 +1,88 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/alloc-counter",
+    "crates/incrlob-core",
+    "crates/incrlob-ingest",
+    "crates/incrlob-py",
+    "crates/incrlob-server",
+]
+exclude = ["web"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/IncrLOB/incrlob"
+authors = ["IncrLOB Contributors"]
+
+[workspace.dependencies]
+# Async runtime
+tokio = { version = "1.38", features = ["full", "tracing"] }
+tokio-tungstenite = { version = "0.21", features = ["native-tls"] }
+tungstenite = "0.21"
+
+# Lock-free structures
+crossbeam = "0.8"
+rtrb = "0.3"
+parking_lot = "0.12"
+
+# Metrics & serialization
+hdrhistogram = "8.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+bytes = "1.5"
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Tracing
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Python bindings
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py311"] }
+
+# Web server
+axum = "0.7"
+tower-http = { version = "0.5", features = ["cors", "trace", "fs"] }
+
+# Random
+rand = "0.8"
+fastrand = "2.0"
+
+# Testing
+proptest = "1.0"
+criterion = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[profile.bench]
+inherits = "release"
+debug = false
+
+[profile.dev]
+opt-level = 2
+debug = true
+
+[[bin]]
+name = "incrlob-demo"
+path = "examples/demo.rs"
+
+[[bin]]
+name = "incrlob-server"
+path = "examples/server.rs"
+
+[[bin]]
+name = "incrlob-bench"
+path = "examples/bench.rs"
+
+[[bin]]
+name = "incrlob-replay"
+path = "examples/replay.rs"

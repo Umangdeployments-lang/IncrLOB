@@ -1,0 +1,8 @@
+[package]
+name = "alloc-counter"
+version = "0.1.0"
+edition = "2021"
+description = "Global allocation counter for zero-allocation verification"
+
+[lib]
+path = "src/lib.rs"

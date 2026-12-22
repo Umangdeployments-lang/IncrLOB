@@ -1,0 +1,35 @@
+{
+  "name": "IncrLOB - Zero-Allocation Incremental Feature Compiler",
+  "short_name": "IncrLOB",
+  "description": "Sub-microsecond L3 order book feature computation with zero heap allocations. Real-time telemetry, deterministic replay, and Python DSL.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#00d4aa",
+  "orientation": "landscape-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["developer", "finance", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Command Palette",
+      "short_name": "Commands",
+      "description": "Open command palette",
+      "url": "/?cmd=palette",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

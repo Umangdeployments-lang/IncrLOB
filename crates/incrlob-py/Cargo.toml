@@ -1,0 +1,20 @@
+[package]
+name = "incrlob-py"
+version = "0.1.0"
+edition = "2021"
+description = "PyO3 bindings for IncrLOB - Python DSL compiler"
+
+[lib]
+name = "incrlob"
+crate-type = ["cdylib"]
+
+[dependencies]
+incrlob-core = { path = "../incrlob-core", features = [] }
+pyo3 = { workspace = true, features = ["extension-module", "abi3-py311"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+
+[build-dependencies]
+pyo3-build-config = "0.22"

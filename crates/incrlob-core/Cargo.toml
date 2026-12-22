@@ -1,0 +1,19 @@
+[package]
+name = "incrlob-core"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-allocation Order Book, Incremental DAG Engine, Bucket Queue"
+
+[dependencies]
+parking_lot = { workspace = true }
+crossbeam = { workspace = true }
+hdrhistogram = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+alloc_counter = { path = "../alloc-counter" }
+
+[dev-dependencies]
+proptest = "1.0"
+rand = "0.8"

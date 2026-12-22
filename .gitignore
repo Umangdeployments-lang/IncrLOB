@@ -1,0 +1,60 @@
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.python-version
+.venv
+venv/
+env/
+.maturin/
+python/incrlob/target/
+python/incrlob/*.egg-info/
+
+# Web
+web/node_modules/
+web/.next/
+web/out/
+web/build/
+web/*.log
+web/.turbo/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Binary replay files
+*.bin
+*.incr
+
+# Coverage
+coverage/
+*.profraw
+*.profdata
+
+# Benchmarks
+benches/target/
